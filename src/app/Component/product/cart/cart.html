@@ -1,0 +1,46 @@
+
+<div class="container">
+    <div class="row">
+        <div class="col-md-12">
+            <h1 class="text-center my-2 fs-bold">Cart</h1>
+        </div>
+
+        @for (item of allProductInCart; track $index) {
+            <div class="col-md-3 my-2">
+                <div class="card " style="width: 18rem;">
+  <img src="{{item.image}}" class="card-img-top w-50 m-auto" alt="...">
+  <div class="card-body">
+    <h5 class="card-title">{{item.title}}</h5>
+    <p class="card-text">{{item.description}}</p>
+   <div >
+       <p class="card-text">discount: <span class="text-success">{{item.discount}} %</span></p>
+      
+   </div>
+  
+   <div >
+ <p class="card-text text-muted text-decoration-line-through">price: <span class="text-danger">{{item.price}}</span></p>
+     <p>
+        price after discount :
+    <span class="text-success">
+  $ {{ ((item?.price ?? 0) - ((item?.price ?? 0) * 0.01 * (item?.discount ?? 0))).toFixed(2) }}
+</span>
+
+   </p>
+
+
+   </div>
+
+
+   <div class="d-flex align-items-center justify-content-between">
+        <a routerLink="/productsDetails/{{item.id}}" class="btn btn-primary">deteails</a>
+        
+    
+   </div>
+
+
+  </div>
+</div>
+            </div>
+        }
+    </div>
+</div>

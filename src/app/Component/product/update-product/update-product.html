@@ -1,0 +1,53 @@
+<div class="container">
+    <div class="row">
+        <h1 class="text-center my-3">add Product</h1>
+        <div class="col-md-12 my-5">
+            <div class="mb-3">
+    <label for="id" class="form-label">ID</label>
+    <input [(ngModel)]="_product.id" type="number" id="id" class="form-control" placeholder="Enter product ID" > 
+  </div>
+
+  <div class="mb-3">
+    <label for="title" class="form-label">Title</label>
+    <input [(ngModel)]="_product.title" type="text" id="title" class="form-control" placeholder="Enter product title">
+  </div>
+
+  <div class="mb-3">
+    <label for="price" class="form-label">Price</label>
+    <input  [(ngModel)]="_product.price" type="number" id="price" class="form-control" placeholder="Enter price">
+  </div>
+
+  <div class="mb-3">
+    <label for="description" class="form-label">Description</label>
+    <textarea  [(ngModel)]="_product.description"  id="description" class="form-control" placeholder="Enter product description"></textarea>
+  </div>
+
+  <div class="mb-3">
+    <label for="category" class="form-label">Category</label>
+    <input  [(ngModel)]="_product.category" type="text" id="category" class="form-control" placeholder="Enter category">
+  </div>
+
+  <div class="mb-3">
+    <label for="discount" class="form-label">Discount (%)</label>
+    <input  [(ngModel)]="_product.discount" type="number" id="discount" class="form-control" placeholder="Enter discount">
+  </div>
+
+  <div class="mb-3">
+    <label for="image" class="form-label">Main Image URL</label>
+    <input  [(ngModel)]="_product.image" type="file" id="image" class="form-control" placeholder="Enter main image URL">
+  </div>
+
+  <div class="mb-3">
+    <label for="images" class="form-label">Images (comma separated URLs)</label>
+    <input  [(ngModel)]="_product.images" type="text" id="images" class="form-control" placeholder="Enter multiple image URLs separated by commas">
+  </div>
+
+  <div class="mb-3">
+    <label for="rating" class="form-label">Rating</label>
+    <input  [(ngModel)]="_product.rating" type="number" id="rating" class="form-control" step="0.1" placeholder="Enter product rating">
+  </div>
+
+  <button (click)="updateProduct()"  type="submit" class="btn btn-primary">Submit</button>
+        </div>
+    </div>
+</div>

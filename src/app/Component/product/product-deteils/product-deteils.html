@@ -1,0 +1,57 @@
+<div class="container">
+    <div class="row">
+        <div class="col-md-12">
+            <h1 class="text-center my-2 fs-bold">All Product</h1>
+        </div>
+
+    <div class="col-md-12">
+
+        <div class="container my-5">
+  <div class="card shadow-lg border-0 rounded-4 overflow-hidden">
+    <div class="row g-0">
+    
+      <div class="col-md-5">
+        <img 
+          src={{product.image}}
+          class="img-fluid h-100 w-100 object-fit-cover"
+          alt="Gaming Laptop"
+        />
+      </div>
+
+    
+      <div class="col-md-7">
+        <div class="card-body p-4">
+          <h3 class="card-title fw-bold mb-3 text-primary">{{product.title}}</h3>
+          <h6 class="text-muted mb-3">Category: <span class="text-dark fw-semibold">{{product.category}}</span></h6>
+
+          <p class="card-text mb-4 text-secondary">
+            {{product.description}}
+          </p>
+
+          <div class="mb-3">
+            <span class="badge bg-success me-2 p-2">Rating: ⭐ 5 / {{product.rating}}</span>
+            <span class="badge bg-info text-dark p-2">Discount: {{product.discount}}%</span>
+          </div>
+
+          <h4 class="fw-bold mb-3">
+            <span class="text-danger">${{ (product.price - (product.price * 0.01 * product.discount)).toFixed(2) }}</span>
+            <small class="text-muted text-decoration-line-through ms-2">${{ product.price }}</small>
+          </h4>
+
+          <button class="btn btn-primary btn-lg rounded-3 me-3">
+            <i class="bi bi-cart-plus"></i> Add to Cart
+          </button>
+          <button class="btn btn-outline-secondary btn-lg rounded-3">
+            <i class="bi bi-heart"></i> Add to Wishlist
+          </button>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+
+    </div>
+    </div>
+</div>
